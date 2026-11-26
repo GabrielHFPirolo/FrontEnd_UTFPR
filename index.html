@@ -1,0 +1,244 @@
+<!doctype html>
+
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="All'Italiana – a verdadeira experiência e sabor da pizza italiana. Conheça nosso cardápio e nossa história."
+    />
+
+    <title>All'Italiana</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Idiqlat:wght@200;300;400&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header-bg" id="inicio">
+      <nav class="menu-header" aria-label="Navegação principal">
+        <a href="#inicio" class="brand">All'Italiana</a>
+
+        <ul id="menu-links">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#historia">Nossa História</a></li>
+          <li><a href="#contatos">Contatos</a></li>
+        </ul>
+      </nav>
+
+      <section class="title-subtitle">
+        <h1>All'Italiana</h1>
+        <h2>A verdadeira experiência e sabor da pizza italiana...</h2>
+        <a href="#cardapio" class="btn">Ver cardápio</a>
+      </section>
+
+      <div class="tricolor" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <!-- CARDÁPIO -->
+      <section class="section cardapio" id="cardapio">
+        <div class="container">
+          <p class="eyebrow">Il Menù</p>
+          <h2 class="section-title">Nosso Cardápio</h2>
+          <p class="section-intro">
+            Massa de longa fermentação, ingredientes frescos e forno a lenha.
+            Escolha a sua categoria favorita.
+          </p>
+
+          <nav class="tabs" aria-label="Categorias do cardápio">
+            <a class="tab" href="#pizzas">Pizzas</a>
+            <a class="tab" href="#bebidas">Bebidas</a>
+            <a class="tab" href="#combos">Combos</a>
+          </nav>
+
+          <!-- Pizzas -->
+          <div class="menu-group" id="pizzas">
+            <h3 class="group-title">Pizzas</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Margherita</h4>
+                <p>Molho de tomate pelado, muçarela de búfala, manjericão fresco e azeite.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Marinara</h4>
+                <p>Molho de tomate, alho, orégano e azeite extravirgem. Sem queijo, pura tradição.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Quattro Formaggi</h4>
+                <p>Muçarela, gorgonzola, parmesão e provolone sobre molho branco.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Calabresa Rustica</h4>
+                <p>Calabresa artesanal, cebola roxa, muçarela e orégano.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Prosciutto e Rucola</h4>
+                <p>Muçarela, presunto cru, rúcula fresca e lascas de parmesão.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Funghi</h4>
+                <p>Mix de cogumelos salteados, muçarela, tomilho e um toque de trufa.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Napolitana</h4>
+                <p>Tomate fatiado, muçarela, parmesão, alho dourado e manjericão.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Nutella e Morango</h4>
+                <p>Opção doce com creme de avelã e morangos frescos.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bebidas -->
+          <div class="menu-group" id="bebidas">
+            <h3 class="group-title">Bebidas</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Refrigerantes</h4>
+                <p>Cola, guaraná e limão. Lata 350 ml ou garrafa 2 L.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Água Mineral</h4>
+                <p>Com ou sem gás, garrafa 500 ml.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Limonata Italiana</h4>
+                <p>Limão siciliano, hortelã e água com gás.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Suco Natural</h4>
+                <p>Laranja, maracujá ou abacaxi com hortelã.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Vinho Tinto da Casa</h4>
+                <p>Taça ou garrafa. Seleção italiana.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Cerveja Artesanal</h4>
+                <p>Pilsen ou IPA, long neck 355 ml.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Combos -->
+          <div class="menu-group" id="combos">
+            <h3 class="group-title">Combos</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Combo Individual</h4>
+                <p>1 pizza média à sua escolha + 1 refrigerante lata.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Combo Casal</h4>
+                <p>1 pizza grande + 2 bebidas + 1 pizza doce pequena de sobremesa.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Combo Família</h4>
+                <p>2 pizzas grandes + refrigerante 2 L + 1 pizza doce média.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Combo Amigos</h4>
+                <p>3 pizzas médias de sabores diferentes + 3 bebidas.</p>
+              </li>
+            </ul>
+          </div>
+
+          <p class="menu-note">
+            Cardápio ilustrativo. Sabores e composições podem variar.
+          </p>
+        </div>
+      </section>
+
+      <!-- NOSSA HISTÓRIA -->
+      <section class="section historia" id="historia">
+        <div class="container historia-grid">
+          <div class="historia-img">
+            <img
+              src="images/nik-owens-40OJLYVWeeM-unsplash.jpg"
+              alt="Pizza napolitana saindo do forno a lenha"
+            />
+          </div>
+
+          <div class="historia-texto">
+            <p class="eyebrow">La Nostra Storia</p>
+            <h2 class="section-title">Nossa História</h2>
+            <p>
+              A All'Italiana nasceu da vontade de levar à mesa o sabor das
+              receitas de família, passadas de geração em geração. Tudo
+              começou em uma pequena cozinha, com farinha, tomate, azeite e
+              muito carinho.
+            </p>
+            <p>
+              Hoje, mantemos o mesmo cuidado: massa de longa fermentação,
+              ingredientes selecionados e o calor do forno a lenha, que dá a
+              cada pizza a crosta dourada e o aroma inconfundível.
+            </p>
+            <p>
+              Mais do que uma pizzaria, queremos ser um lugar de encontro,
+              onde amigos e famílias se reúnem para compartilhar boas
+              conversas e bons sabores.
+            </p>
+
+            <ul class="valores">
+              <li><strong>Tradição</strong><span>Receitas de família</span></li>
+              <li><strong>Frescor</strong><span>Ingredientes selecionados</span></li>
+              <li><strong>Forno a lenha</strong><span>Sabor autêntico</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contatos">
+      <div class="tricolor" aria-hidden="true"></div>
+
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-brand">All'Italiana</h3>
+          <p>A verdadeira experiência e sabor da pizza italiana.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Horário</h4>
+          <ul>
+            <li>Terça a quinta: 18h às 23h</li>
+            <li>Sexta e sábado: 18h às 00h</li>
+            <li>Domingo: 17h às 23h</li>
+            <li>Segunda: fechado</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li>Rua das Oliveiras, 123 – Centro</li>
+            <li>(43) 0000-0000</li>
+            <li>contato@allitaliana.com.br</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegue</h4>
+          <ul>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#historia">Nossa História</a></li>
+            <li><a href="#inicio">Voltar ao topo</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 All'Italiana. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
